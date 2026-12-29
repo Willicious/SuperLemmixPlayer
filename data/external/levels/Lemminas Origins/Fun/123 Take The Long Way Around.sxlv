@@ -1,6 +1,6 @@
 # ----------------------------- 
 #        SuperLemmix Level      
-#   Created with SLXEditor 3.0.2
+#   Created with SLXEditor 3.4
 # ----------------------------- 
  
 #        Level info             
@@ -8,13 +8,13 @@
  TITLE Take The Long Way Around
  AUTHOR WillLem/Shmoley
  ID x169EC876169EC875
- VERSION x000000000000000C
+ VERSION x000000000000000E
  
 #       Level dimensions        
 # ----------------------------- 
  WIDTH 840
  HEIGHT 160
- START_X 310
+ START_X 326
  START_Y 80
  THEME willlem_lemminas_classic
  
@@ -532,23 +532,23 @@
  $TERRAIN
    STYLE slx_crystal
    PIECE bar_01
-   X 63
-   Y -30
+   X 59
+   Y -38
    ONE_WAY
  $END
  
  $TERRAIN
    STYLE slx_crystal
    PIECE orb
-   X 56
-   Y 21
+   X 52
+   Y 13
    ONE_WAY
  $END
  
  $TERRAIN
    STYLE slx_crystal
    PIECE bar_01
-   X 91
+   X 87
    Y 83
    ONE_WAY
  $END
@@ -564,7 +564,7 @@
  $TERRAIN
    STYLE slx_crystal
    PIECE orb
-   X 84
+   X 80
    Y 57
    ONE_WAY
  $END
@@ -619,7 +619,7 @@
  $TERRAIN
    STYLE slx_crystal
    PIECE bar_01
-   X 63
+   X 59
    Y 88
    ONE_WAY
  $END
@@ -642,7 +642,7 @@
  $TERRAIN
    STYLE slx_crystal
    PIECE orb
-   X 56
+   X 52
    Y 65
    ONE_WAY
  $END
@@ -650,7 +650,7 @@
  $TERRAIN
    STYLE slx_crystal
    PIECE bar_01
-   X 35
+   X 31
    Y 96
    ONE_WAY
  $END
@@ -666,7 +666,7 @@
  $TERRAIN
    STYLE slx_crystal
    PIECE orb
-   X 28
+   X 24
    Y 73
    ONE_WAY
  $END
